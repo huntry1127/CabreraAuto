@@ -1,0 +1,96 @@
+[
+  {
+    "id": "7be0c29f-0b5d-4ec4-9feb-85a63ec1b78c",
+    "status": "available",
+    "year": 2020,
+    "make": "jeep",
+    "model": "compass",
+    "price": 10000,
+    "mileage": 60000,
+    "features": [],
+    "images": [
+      "https://cdn.sanity.io/images/sla6i9i4/production/1da9d1941bf35ef75551e680e66171ddf234cec2-4032x3024.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/b5ca93d483214bf56708c986da132b5bdc8fc6fd-4032x3024.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/683900f9d5eca31b5c7943be54c53ad6ebd3645b-4032x3024.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/797001cc69fb0166944ee21cd757cbae5862cee4-4032x3024.jpg"
+    ],
+    "createdAt": "2026-11-19T09:50:34Z"
+  },
+  {
+    "id": "51bb1a9b-5c39-4fd8-90f5-d8b61c44a7e4",
+    "status": "available",
+    "year": 2005,
+    "make": "Volvo",
+    "model": "S40",
+    "price": 3000,
+    "mileage": 214000,
+    "description": "AWD",
+    "features": [],
+    "images": [
+      "https://cdn.sanity.io/images/sla6i9i4/production/cad45bb5eb012a8da83ec62391b17ee5f0d59d56-3024x3083.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/51f10d97e6b102f747f504ff7a28382c58837019-3024x4032.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/38427f09c7c74cc0614b02bd0bcad457d80f20b0-4032x3024.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/5c88a5e17520499315ef3ee2538e3e06b99a09f7-3024x3405.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/b34f5309066e8b247c7c0b68ba51e6f7dddd874f-3024x4032.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/dbdb92b45c76594cf319406fd6a41fcfc6cd5687-3024x2874.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/50e571fc6cfff8bb8162ff87a7d2f05cd5963af0-3024x4032.jpg"
+    ],
+    "createdAt": "2026-11-04T15:09:34Z"
+  },
+  {
+    "id": "fd9cb150-12d2-4e8a-8c15-61888da1fb01",
+    "status": "available",
+    "year": 2011,
+    "make": "Nissan",
+    "model": "Versa",
+    "price": 4500,
+    "mileage": 160000,
+    "description": "Remote start",
+    "features": [],
+    "images": [
+      "https://cdn.sanity.io/images/sla6i9i4/production/2b959e5cfcf460a63a13cc0ec029579fd02e19d7-3024x2677.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/9f6a44fc562f69cdfcaa065926281c2b6078da72-3024x3760.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/a9a39a01eea4a96dc9a5dc2ab999d551c1cbb832-4032x3024.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/9f6a44fc562f69cdfcaa065926281c2b6078da72-3024x3760.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/f8ab12b9d55c8d935709ce61f5cc5d3cd325b96b-2092x3450.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/e7c8cff2e12a51b35cd5c68f6f6ee98b23a32c92-2770x1971.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/6854e6a1004fbdc657e15b51279e50dbe6361962-3024x3874.jpg"
+    ],
+    "createdAt": "2026-10-24T18:36:11Z"
+  },
+  {
+    "id": "100c1732-8075-48e8-8e9f-912d0766cff0",
+    "status": "available",
+    "year": 2008,
+    "make": "honda",
+    "model": "crv",
+    "price": 5800,
+    "mileage": 128500,
+    "features": [],
+    "images": [
+      "https://cdn.sanity.io/images/sla6i9i4/production/2be83d7512d766e89e65814f0fb9003d71de5c31-2517x2759.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/f554787fa289673ecec88e82bd0b432b1d574f64-4032x2135.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/c04d0a4f38c634ae3bbb8ca1181ea378b7590b15-3024x4032.jpg",
+      null
+    ],
+    "createdAt": "2026-10-22T16:01:28Z"
+  },
+  {
+    "id": "75db1dff-3fdc-4e12-9d30-f9b2643fbbf8",
+    "status": "available",
+    "year": 2015,
+    "make": "Jeep",
+    "model": "Patriot",
+    "price": 5250,
+    "mileage": 141400,
+    "features": [],
+    "images": [
+      "https://cdn.sanity.io/images/sla6i9i4/production/7587443d7ee7ae9698664363a4f2d7c6029e604b-2674x3366.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/de83aebdd2bc51ddd60612705c6d4d2dd2fb4dbb-3024x3079.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/039f69fa8fc38ac5a177726ef0320325a4767fc8-2635x2242.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/49ed5b339fee4fb16cb23bc6ed3c690a000b66dd-2951x3108.jpg",
+      "https://cdn.sanity.io/images/sla6i9i4/production/0c2f5449925019c2e66f986466465dae9fe44c6e-3024x4032.jpg"
+    ],
+    "createdAt": "2026-10-22T15:59:02Z"
+  }
+]

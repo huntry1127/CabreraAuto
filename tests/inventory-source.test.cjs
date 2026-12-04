@@ -10,3 +10,18 @@ test('unconfigured site keeps manual inventory without requesting a network',asy
 test('configured source uses published perspective and direct API without credentials',async()=>{let called;const result=await source(async(url,options)=>{called={url,options};return {ok:true,json:async()=>({result:[vehicle]})};}).load({projectId:'project1',dataset:'production',apiVersion:'2026-10-05'});assert.equal(called.url.hostname,'project1.api.sanity.io');assert.equal(called.url.searchParams.get('perspective'),'published');assert.match(called.url.searchParams.get('query'),/status == "available"/);assert.match(called.url.searchParams.get('query'),/drafts/);assert.equal(called.options.credentials,'omit');assert.equal(called.options.cache,'no-store');assert.equal(result.vehicles.length,1);});
 test('HTTP and invalid response errors do not fall back to stale stock',async()=>{const config={projectId:'project1',dataset:'production',apiVersion:'2026-10-05'};await assert.rejects(source(async()=>({ok:false})).load(config,[vehicle]));await assert.rejects(source(async()=>({ok:true,json:async()=>({result:{}})})).load(config,[vehicle]));});
 test('invalid configuration never triggers a network request',async()=>{await assert.rejects(source(()=>{throw Error('unexpected fetch');}).load({projectId:'project/evil',dataset:'production',apiVersion:'2026-10-05'}),/Invalid inventory connection/);});
+
+test('GitHub inventory loads current listings and allows repository photos', async () => {
+  const published = {...vehicle, images: [...vehicle.images, 'assets/camry/front.webp', 'assets/../test.jpg']};
+  const sold = {...vehicle, id: 'car-2', status: 'sold'};
+  const inventory = source(async (url, options) => {
+    assert.equal(url, 'inventory.json');
+    assert.equal(options.cache, 'no-store');
+    return {ok: true, json: async () => [published, sold]};
+  });
+  const result = await inventory.load({inventoryFile: 'inventory.json'});
+  assert.equal(result.source, 'file');
+  assert.equal(result.vehicles.length, 1);
+  assert.equal(result.vehicles[0].images.length, 2);
+  assert.equal(result.vehicles[0].images[1], 'assets/camry/front.webp');
+});

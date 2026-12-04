@@ -18,6 +18,6 @@ Before presenting shop pricing, replace all sample allowances with approved pric
 
 ## Autos for sale
 
-`autos-for-sale.html` includes search, body and budget filters, sorting, and a vehicle-details dialog with a photo gallery. `inventory.js` holds `window.CABRERA_INVENTORY`, currently empty because no actual listings have been supplied. The page shows an honest empty state until records are added.
+`autos-for-sale.html` includes search, body and budget filters, sorting, and a vehicle-details dialog with a photo gallery. `inventory.json` holds the listings published by GitHub Pages. Use the [owner page](https://cabreraautoservices.com/owner.html) to edit listings in GitHub.
 
 Vehicle fields: `id`, `year`, `make`, `model`, `trim`, `price` (number or null for call-for-price), `mileage` (number), `body`, `transmission`, `fuel`, `exterior`, `description`, `features` (array of strings), and `images` (array of asset paths or HTTPS URLs). Publish only verified listing information and authorized photographs. Put vehicle photos in `assets/`.
