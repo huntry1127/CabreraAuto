@@ -26,8 +26,8 @@
     }));
   }
   async function load(config = window.CABRERA_INVENTORY_CONFIG || {}, fallback = window.CABRERA_INVENTORY || []) {
-    if (config.inventoryFile === 'inventory.json') {
-      const response = await fetch(config.inventoryFile, {cache: 'no-store'});
+    if (config.inventoryFile === 'inventory.json' || config.inventoryFile === 'https://cabreraautoservices.com/inventory.json') {
+      const response = await fetch(config.inventoryFile, {cache: 'no-store', credentials: 'omit'});
       if (!response.ok) throw new Error('Inventory is temporarily unavailable');
       return {vehicles: normalize(await response.json(), true), source: 'file'};
     }
