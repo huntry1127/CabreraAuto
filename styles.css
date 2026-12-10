@@ -117,30 +117,8 @@
   from { transform: translate(0, -1em); }
   to { transform: translate(var(--drift), 100%); }
 }
-.oil-change-snow-control {
-  display: flex;
-  align-items: center;
-  width: fit-content;
-  min-height: 28px;
-  gap: 6px;
-  margin-top: 4px;
-  font-size: 12px;
-  cursor: pointer;
-}
-.oil-change-snow-control input {
-  margin: 0;
-  accent-color: var(--green);
-}
-.oil-change-snow-control input:focus-visible {
-  outline: 2px solid var(--green);
-  outline-offset: 2px;
-}
-.oil-change-offer:has(.oil-change-snow-control input:checked) .oil-change-snow span {
-  animation-play-state: paused;
-}
 @media (prefers-reduced-motion: reduce) {
-  .oil-change-snow,
-  .oil-change-snow-control {
+  .oil-change-snow {
     display: none;
   }
 }
