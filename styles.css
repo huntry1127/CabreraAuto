@@ -45,6 +45,8 @@
   background: #fff;
 }
 .oil-change-offer {
+  position: relative;
+  isolation: isolate;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto;
   align-items: center;
@@ -53,7 +55,7 @@
   border: 1px solid var(--line);
   border-left: 6px solid var(--red);
   border-radius: 7px;
-  background: var(--light);
+  background: #edf4fb;
 }
 .oil-change-offer h2 {
   margin: 0;
@@ -89,5 +91,56 @@
   }
   .oil-change-action .button {
     width: 100%;
+  }
+}
+
+.oil-change-snow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: 0 6px 6px 0;
+  pointer-events: none;
+}
+.oil-change-snow span {
+  position: absolute;
+  top: 0;
+  left: var(--x);
+  height: 100%;
+  color: #2967a1;
+  opacity: .28;
+  font-size: var(--size);
+  line-height: 1;
+  animation: oil-change-snowfall var(--duration) linear var(--delay) infinite;
+}
+@keyframes oil-change-snowfall {
+  from { transform: translate(0, -1em); }
+  to { transform: translate(var(--drift), 100%); }
+}
+.oil-change-snow-control {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 28px;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.oil-change-snow-control input {
+  margin: 0;
+  accent-color: var(--green);
+}
+.oil-change-snow-control input:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.oil-change-offer:has(.oil-change-snow-control input:checked) .oil-change-snow span {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .oil-change-snow,
+  .oil-change-snow-control {
+    display: none;
   }
 }
