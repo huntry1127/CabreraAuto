@@ -39,3 +39,55 @@
 /* Visible social link on both public pages. */
 .topbar .wrap{align-items:center;gap:6px 16px;flex-wrap:wrap}.topbar-links{display:flex;align-items:center;gap:16px;margin-left:auto}.social-link{display:inline-flex;align-items:center;gap:6px;min-height:30px;color:inherit;font-weight:600}.social-link svg{display:block;flex-shrink:0}.social-link:hover span{text-decoration:underline}.topbar .social-link:focus-visible{outline:2px solid white;outline-offset:2px}
 @media(max-width:480px){.topbar .wrap{gap:0;padding:5px 0}.topbar .wrap>span{flex-basis:100%}.topbar-links{width:100%;margin:0;justify-content:space-between;gap:12px}.topbar .social-link{min-height:32px;font-size:10px}}
+
+.oil-change-special {
+  padding: 28px 0;
+  background: #fff;
+}
+.oil-change-offer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(20px, 4vw, 38px);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--red);
+  border-radius: 7px;
+  background: var(--light);
+}
+.oil-change-offer h2 {
+  margin: 0;
+  color: var(--green);
+  font-size: clamp(28px, 3.4vw, 42px);
+}
+.oil-change-offer h2 span {
+  display: block;
+  color: var(--red);
+  font-size: clamp(54px, 6vw, 82px);
+  font-weight: 700;
+  line-height: 1;
+}
+.oil-change-includes {
+  margin: 0;
+  padding-left: 1.25em;
+}
+.oil-change-includes li::marker {
+  color: var(--green);
+}
+.oil-change-action p {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+.oil-change-action .button {
+  min-height: 44px;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .oil-change-offer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .oil-change-action .button {
+    width: 100%;
+  }
+}
